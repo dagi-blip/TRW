@@ -1,0 +1,18 @@
+Class,Training Images,Percentage,Class Weight
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,359,2.12,2.7688
+Corn_(maize)___Common_rust_,834,4.94,1.1918
+Corn_(maize)___Northern_Leaf_Blight,689,4.08,1.4427
+Corn_(maize)___healthy,813,4.81,1.2226
+Potato___Early_blight,700,4.14,1.42
+Potato___Late_blight,700,4.14,1.42
+Potato___healthy,106,0.63,9.3774
+Tomato___Bacterial_spot,1488,8.81,0.668
+Tomato___Early_blight,700,4.14,1.42
+Tomato___Late_blight,1330,7.87,0.7474
+Tomato___Leaf_Mold,666,3.94,1.4925
+Tomato___Septoria_leaf_spot,1239,7.33,0.8023
+Tomato___Spider_mites Two-spotted_spider_mite,1173,6.94,0.8474
+Tomato___Target_Spot,982,5.81,1.0122
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,3749,22.19,0.2651
+Tomato___Tomato_mosaic_virus,261,1.54,3.8084
+Tomato___healthy,1109,6.56,0.8963
