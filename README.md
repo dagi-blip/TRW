@@ -31,7 +31,7 @@ The `dataset_clean/` folder is intentionally **not stored in this GitHub reposit
 
 The prepared dataset is shared separately through Google Drive:
 
-**[Open the prepared dataset on Google Drive](https://drive.google.com/drive/folders/1jlSdzgsVsI_Y8rozA_45hOunVqPsQD1W?usp=sharing)**
+**[Open the prepared dataset on Google Drive](https://drive.google.com/drive/folders/1bcZjlznSlfVTXoKfs3OTs4bKbbhsadiC?usp=sharing)**
 
 
 After downloading the folder from Drive, place `dataset_clean/` in the project root, alongside the Python scripts. Its structure should be:
