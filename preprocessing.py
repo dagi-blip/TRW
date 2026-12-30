@@ -1,4 +1,3 @@
-
 from torchvision import transforms
 from PIL import Image
 from pathlib import Path
@@ -7,9 +6,9 @@ import torch
 
 
 
-# 1. PREPROCESSING AND AUGMENTATION
+#PREPROCESSING AND AUGMENTATION
 
-# Preprocessing and augmentation for training images
+#Preprocessing and augmentation for training images
 train_transform = transforms.Compose([
     transforms.Resize((224, 224)),
 
@@ -73,7 +72,7 @@ print("Processed image data type:", processed_image.dtype)
 
 
 
-# 3. VISUALIZE DATA AUGMENTATION
+#VISUALIZE DATA AUGMENTATION
 
 # Load one original training image
 image_path = next(

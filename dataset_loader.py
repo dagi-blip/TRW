@@ -1,4 +1,3 @@
-
 from pathlib import Path
 import random
 
@@ -9,9 +8,7 @@ from torch.utils.data import DataLoader
 from preprocessing import train_transform, eval_transform
 
 
-# ==========================================
-# 1. CONFIGURATION
-# ==========================================
+#CONFIGURATION
 
 DATASET_PATH = Path("dataset_clean")
 
@@ -20,10 +17,7 @@ RANDOM_SEED = 42
 
 NUM_WORKERS = 0
 
-
-# ==========================================
-# 2. REPRODUCIBILITY
-# ==========================================
+#REPRODUCIBILITY
 
 def seed_worker(worker_id):
     worker_seed = torch.initial_seed() % 2**32
@@ -34,9 +28,7 @@ generator = torch.Generator()
 generator.manual_seed(RANDOM_SEED)
 
 
-# ==========================================
-# 3. LOAD AND VALIDATE DATASETS
-# ==========================================
+#LOAD AND VALIDATE DATASETS
 
 def create_datasets():
 
@@ -88,9 +80,7 @@ def create_datasets():
     return train_dataset, validation_dataset, test_dataset
 
 
-# ==========================================
-# 4. CREATE DATA LOADERS
-# ==========================================
+#CREATE DATA LOADERS
 
 def create_data_loaders():
 
@@ -127,9 +117,7 @@ def create_data_loaders():
     )
 
 
-# ==========================================
-# 5. DISPLAY DATASET INFORMATION
-# ==========================================
+#DISPLAY DATASET INFORMATION
 
 def display_dataset_information(
     train_dataset,
@@ -155,9 +143,7 @@ def display_dataset_information(
     print("\nTotal images:", total)
 
 
-# ==========================================
-# 6. TEST DATA LOADER
-# ==========================================
+#TEST DATA LOADER
 
 if __name__ == "__main__":
 
