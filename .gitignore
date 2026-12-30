@@ -1,7 +1,7 @@
 # Dataset images
 dataset_clean/
 dataset/
-"plantvillage dataset"/
+plantvillage dataset/
 
 # Python cache
 __pycache__/
